@@ -1,0 +1,6 @@
+revision:9a0990eb87673c3b8c2c50d6b28e0afade9992c9
+version:1.0.0.8
+pub date:2025-09-02 19:47:55
+arch:x86_64
+region:cn
+repo name:soarbench/micro_bench/coremark_riscv_64

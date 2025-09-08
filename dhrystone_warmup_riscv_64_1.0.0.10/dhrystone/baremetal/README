@@ -1,0 +1,16 @@
+Compile:
+
+//for example
+make TEST=testname [PAGE=4K] [SIZE=16*KB]  [WARMLOOP=2] [BENCHLOOP=10]
+EX: make TEST=dhrystone PAGE=1G WARMLOOP=10 BENCHLOOP=100
+
+TEST: source filename;
+PAGE: optional, support 1GB/2MB/4KB page, default PAGE=1G;
+SIZE: memory access size;
+STRIDE: fixed delta address value, used by stride/thrash latency test
+WARMLOOP: warmup loop number
+BENCHLOOP: bench loop number
+
+
+Sim:
+

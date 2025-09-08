@@ -1,0 +1,22 @@
+# Compile
+
+Usage:
+
+```
+make CC=[...] TIMER=[TIME/TIMES/CLOCK] ITERS=[...] OPTIMIZE=[...]
+
+CC       : C compiler name
+TIMER    : Timer function, can be TIME/TIMES/CLOCK
+HZ       : Frequency of times(2) clock ticks
+ITERS    : Iterations
+OPTIMIZE :  Optimization Level
+CFLAGS   : C Flags
+LDFLAGS  : Linker Flags
+```
+
+Example:
+
+```
+make CC=gcc TIMER=CLOCK ITERS=500000000 OPTIMIZE=-O2
+make CC=riscv64-unknown-linux-gnu-gcc TIMER=CLOCK ITERS=500000000 OPTIMIZE=-O2
+```
